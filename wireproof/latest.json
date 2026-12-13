@@ -12,14 +12,14 @@
         "notes": "- FIXED: Opening a project no longer closes the program on PCs whose processor lacks AVX-512\n- IMPROVED: A crash report names the processor and Windows version, and the next start adds Windows' own record of the crash"
       },
       "beta": {
-        "version": "0.74.0",
-        "url": "https://github.com/JORacing/engineering-solutions-updates/releases/download/wireproof-v0.74.0/WireProof-Setup-0.74.0.exe",
-        "sha256": "088922229cfb037aeb7a3a7449454015788f7a5b221717324c3e0771377c0cf6",
-        "size": 42997835,
+        "version": "0.74.1",
+        "url": "https://github.com/JORacing/engineering-solutions-updates/releases/download/wireproof-v0.74.1/WireProof-Setup-0.74.1.exe",
+        "sha256": "363e42c63b54e8d71296f78460b1bb34cd4651652c30185327193b8c431246a2",
+        "size": 43010557,
         "date": "2026-12-13",
-        "notes": "- IMPROVED: A new license window: email the license request with one click, then drop the license file on the window or paste the key\n- NEW: An update button in the menu bar's top right corner shows a check, a download and a ready update; click it for the details\n- IMPROVED: The WIRE columns' header band is blue, so it no longer looks like LOCAL"
+        "notes": "- FIXED: The node dialog's Terminal list is as wide as its longest entry, so every terminal and its wire range reads in full\n- FIXED: A double-click on the node dialog's Terminal cell opens its list and it stays open\n- IMPROVED: A selected dropdown cell shows a small \u25be; click it again to open the list at once"
       }
     }
   },
-  "signature": "kELjc9bFfHhBrsYoeUb58M0XKpBrWVdpA1a+C0M8A6SEjZ9yEn2xIVGWJAlVUDe7NBbEtuE05QCUhERhNYGsBQ=="
+  "signature": "TrUa364ghcH3ThVAFNocQiDqS17uVqxCQ/WCxFDnFv4/u9E+MpwKm6UCPg9W+xXjp/O9lJ8GmpVfdFNzCE9YBQ=="
 }
