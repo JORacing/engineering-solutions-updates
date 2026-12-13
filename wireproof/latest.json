@@ -1,7 +1,7 @@
 {
   "payload": {
     "product": "WireProof",
-    "generated": "2026-12-02",
+    "generated": "2026-12-13",
     "channels": {
       "stable": {
         "version": "0.72.1",
@@ -12,14 +12,14 @@
         "notes": "- FIXED: Opening a project no longer closes the program on PCs whose processor lacks AVX-512\n- IMPROVED: A crash report names the processor and Windows version, and the next start adds Windows' own record of the crash"
       },
       "beta": {
-        "version": "0.73.0",
-        "url": "https://github.com/JORacing/engineering-solutions-updates/releases/download/wireproof-v0.73.0/WireProof-Setup-0.73.0.exe",
-        "sha256": "f6bf0168015d10a4f106609a7e9e8ee52a4aaaad838bc18622467f93347d3d8c",
-        "size": 42897268,
-        "date": "2026-12-02",
-        "notes": "- NEW: A wire can join two cavities of one node: pick the node's own connector in Remote Connector; it shows a row per cavity and has its own length (100 mm until typed)\n- FIXED: A Parts Database change made on a PC whose clock runs behind is now seen by every PC\n- IMPROVED: The Parts Database Reload button also reloads what the canvas and the Design Rule Check use\n- IMPROVED: The node dialog's Connector, Remote Connector and Node lists show each entry as node \u00b7 ID \u00b7 label\n- IMPROVED: Picking one of two identical connectors in the Connector list keeps the row on that connector\n- IMPROVED: Dropdown lists no longer highlight the entry under the mouse; a click picks\n- NEW: The Design Rule Check flags a wire whose two ends carry different function names\n- NEW: The Design Rule Check flags a name, C-number or S-number that two things in a harness carry\n- FIXED: Split connectors: an end follows a node or C-number rename, a removed connector's end goes on Save, and a pigtail from an end is cut to its full length\n- FIXED: A node named like a splice is no longer taken for the splice in a wire's Node cell, and a node can no longer be renamed to a splice's number"
+        "version": "0.74.0",
+        "url": "https://github.com/JORacing/engineering-solutions-updates/releases/download/wireproof-v0.74.0/WireProof-Setup-0.74.0.exe",
+        "sha256": "088922229cfb037aeb7a3a7449454015788f7a5b221717324c3e0771377c0cf6",
+        "size": 42997835,
+        "date": "2026-12-13",
+        "notes": "- IMPROVED: A new license window: email the license request with one click, then drop the license file on the window or paste the key\n- NEW: An update button in the menu bar's top right corner shows a check, a download and a ready update; click it for the details\n- IMPROVED: The WIRE columns' header band is blue, so it no longer looks like LOCAL"
       }
     }
   },
-  "signature": "sqlpxEsSIGinuuGUafUgBN5DlPgPwN7qhK5dsn1C7j+ZweVSTgbrcU2B3zikEySxaang95AkjlN0DwtM8aqFCA=="
+  "signature": "kELjc9bFfHhBrsYoeUb58M0XKpBrWVdpA1a+C0M8A6SEjZ9yEn2xIVGWJAlVUDe7NBbEtuE05QCUhERhNYGsBQ=="
 }
