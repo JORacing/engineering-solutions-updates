@@ -1,25 +1,17 @@
 {
   "payload": {
     "product": "WireProof",
-    "generated": "2026-12-13",
+    "generated": "2026-12-15",
     "channels": {
       "stable": {
-        "version": "0.72.1",
-        "url": "https://github.com/JORacing/engineering-solutions-updates/releases/download/wireproof-v0.72.1/WireProof-Setup-0.72.1.exe",
-        "sha256": "1bb1f1481e7c779380cdbec7418360bdfb38fcaecf4d93851175715060f80daf",
-        "size": 42838668,
-        "date": "2026-11-19",
-        "notes": "- FIXED: Opening a project no longer closes the program on PCs whose processor lacks AVX-512\n- IMPROVED: A crash report names the processor and Windows version, and the next start adds Windows' own record of the crash"
-      },
-      "beta": {
         "version": "0.74.1",
         "url": "https://github.com/JORacing/engineering-solutions-updates/releases/download/wireproof-v0.74.1/WireProof-Setup-0.74.1.exe",
         "sha256": "363e42c63b54e8d71296f78460b1bb34cd4651652c30185327193b8c431246a2",
         "size": 43010557,
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notes": "- FIXED: The node dialog's Terminal list is as wide as its longest entry, so every terminal and its wire range reads in full\n- FIXED: A double-click on the node dialog's Terminal cell opens its list and it stays open\n- IMPROVED: A selected dropdown cell shows a small \u25be; click it again to open the list at once"
       }
     }
   },
-  "signature": "TrUa364ghcH3ThVAFNocQiDqS17uVqxCQ/WCxFDnFv4/u9E+MpwKm6UCPg9W+xXjp/O9lJ8GmpVfdFNzCE9YBQ=="
+  "signature": "ljJX37iJMhkCw6fBnbtvZ91M4Zzk1yuqTkmCugsMPYYpEf7vuWrjO2ffmoegSPq+iQ/Tpus7ZrpOo9C33lNjAA=="
 }
